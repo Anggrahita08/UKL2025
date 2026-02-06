@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8 !important;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style untuk kontainer jadwal */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.schedule {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.day {
+    flex: 1 1 calc(50% - 20px);
+    background-color: #e8f0fe;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.day h2 {
+    text-align: center;
+    color: #2a4d8c;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    background-color: #ffffff;
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 5px;
+    border: 1px solid #d0dce8;
+}
+footer {
+    background-color: #4e2a57;
+    color: #f7f4f8;
+    text-align: center;
+    padding: 20px 25px;
+    font-size: 14px;
+    margin-top: 40px;
+    box-shadow: 0 -2px 5px rgba(138, 109, 122, 0.4);
+}

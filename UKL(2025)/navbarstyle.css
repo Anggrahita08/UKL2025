@@ -1,0 +1,135 @@
+body {
+    background-color: #f0f4f8 !important;;
+}
+
+/* Unified Navigation Bar Styles */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #4e2a57; /* Unified background color */
+    padding: 12px 25px; /* Consistent padding */
+    box-shadow: 0 2px 5px rgba(138, 109, 122, 0.4);
+}
+
+.logo {
+    background-color: #c47ead; /* Logo background color */
+    color: #ffffff; /* Logo text color */
+    padding: 10px 20px; /* Consistent padding */
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 24px; /* Consistent font size */
+    letter-spacing: 1px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px; /* Consistent margin between items */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f7f4f8; /* Link color */
+    font-weight: 600;
+    font-size: 16px; /* Consistent font size */
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding: 10px 15px; /* Consistent padding for links */
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    color: #ffe9f0; /* Hover color */
+    border-bottom: 2px solid #ffe9f0; /* Hover underline color */
+}
+
+footer {
+    background-color: #4e2a57; 
+    color: #f7f4f8; 
+    text-align: center;
+    padding: 20px 25px; 
+    font-size: 14px; 
+    margin-top: 40px; 
+    box-shadow: 0 -2px 5px rgba(138, 109, 122, 0.4); 
+}
+
+
+/* Responsive Menu Icon */
+.menu-icon {
+    font-size: 55px; /* Consistent icon size */
+    display: none; /* Hidden by default */
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Full height of the screen */
+}
+
+.content {
+    flex: 1; /* Biar ngisi ruang kosong antara header & footer */
+}
+
+
+@media only screen and (max-width: 768px) {
+    nav ul {
+        flex-direction: column; /* Stack items vertically on small screens */
+    }
+
+    .menu-icon {
+        display: flex; /* Show menu icon on small screens */
+        align-items: center;
+        color: white; /* Icon color */
+    }
+}
+
+.main-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.kelas-img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.full-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .no-padding {
+    padding: 0;
+    margin: 0;
+  }
+  
+  /* Pastikan margin dihapus dari main-content kalau masih pakai */
+  .main-content {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Pastikan footer tidak pakai margin-top */
+  footer {
+    margin-top: 0;
+  }
+  

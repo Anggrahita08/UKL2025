@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI, Tahoma, Geneva, Verdana, sans-serif';
+  background-color: #f2f2f2 !important;
+  color: #333;
+}
+
+/* Judul yang lebih simple dan modern */
+.judul {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 28px;
+  color: #512b58;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Grid modern untuk kartu anggota */
+.struktur-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 40px;
+}
+
+/* Kartu anggota bergaya clean */
+.anggota {
+  background-color: white;
+  width: 250px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 20px;
+  border-top: 5px solid #dfa7d6;
+}
+
+
+
+.anggota:hover {
+  transform: translateX(10px);
+  box-shadow: 0 18px 40px rgba(69, 27, 124, 0.35);
+  border-left-color: #9f78d1;
+  border-color: #9f78d1;
+}
+
+.anggota img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #dfa7d6;
+  margin-bottom: 20px;
+}
+
+.anggota h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #512b58;
+  font-weight: 600;
+}
+
+.anggota p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Footer tetap */
+footer {
+  background-color: #4e2a57;
+  color: #f7f4f8;
+  text-align: center;
+  padding: 20px 25px;
+  font-size: 14px;
+  margin-top: 40px;
+  box-shadow: 0 -2px 5px rgba(138, 109, 122, 0.4);
+}
